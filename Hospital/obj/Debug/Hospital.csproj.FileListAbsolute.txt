@@ -1,0 +1,12 @@
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\bin\Debug\Hospital.exe.config
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\bin\Debug\Hospital.exe
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\bin\Debug\Hospital.pdb
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.csproj.AssemblyReference.cache
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.Properties.Resources.resources
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.csproj.GenerateResource.cache
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.csproj.CoreCompileInputs.cache
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.exe
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.pdb
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.exe.config
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.Inicio.resources
+H:\Emerson\Documents\Visual Stu\Hospital\Hospital\obj\Debug\Hospital.MenuPrincipal.resources
